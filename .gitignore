@@ -1,0 +1,12 @@
+# Ignorar todos los secrets de Kubernetes en cualquier subcarpeta
+**/*secret.yaml
+**/*secret*.yaml
+
+# Ignorar archivos de variables de entorno locales de los servicios
+**/.env
+**/.env.local
+
+# Ignorar carpetas de dependencias y compilación
+**/node_modules/
+**/dist/
+**/out/
